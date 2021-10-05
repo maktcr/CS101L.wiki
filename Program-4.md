@@ -5,8 +5,6 @@ CS101Lget_bank() -> int:functionAsk the user for how many chips they want to sta
 
 source code
 ![](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.25%20PM.pdf)
-![](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.47%20PM.pdf)
-![](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.59%20PM.pdf)
 
 code output
 
