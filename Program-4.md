@@ -4,9 +4,9 @@ CS101LTo test this function, run the program like normal and then stop the execu
 CS101Lget_bank() -> int:functionAsk the user for how many chips they want to start with.  Must be greater than 0 and less than 101.  If not valid entry then it will warn the user and keep asking until they enter valid input and return the valid input.get_payout(wager, matches):functionReturns the payout based on the # of matches and the wager.  It assumes that the bank did not automatically initially subtract the wager.  If matches is 3, then the payout is 10 times the wager and subtract the wager.  If matches is 2 then the payout is 3 times the wager and subtract the wager.  If matches is 0, then the payout is the negative of the wager.  Finishing the program.You will have to modify the main program in order to finish, but most of the work is done and you can see how functions make the main program much smaller, more compact, easier to comprehend and to debug.
 
 source code
-![source code1](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.25%20PM.pdf)
-![source code2](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.47%20PM.pdf)
-![source code 3](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.59%20PM.pdf)
+![](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.25%20PM.pdf)
+![](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.47%20PM.pdf)
+![](https://github.com/maktcr/CS101L/blob/main/Assignment_4/Screenshots/Screen%20Shot%202021-10-04%20at%209.27.59%20PM.pdf)
 
 code output
 
