@@ -101,6 +101,14 @@ _**Create a Median Function**_
 
 _**Source code**_:
 
+![](https://github.com/maktcr/CS101L/blob/main/Assignment_13/Screenshots/Screen%20Shot%202021-12-14%20at%2010.03.14%20PM.png)
 
+![](https://github.com/maktcr/CS101L/blob/main/Assignment_13/Screenshots/Screen%20Shot%202021-12-14%20at%2010.03.40%20PM.png)
+
+grades.py
+
+![](https://github.com/maktcr/CS101L/blob/main/Assignment_13/Screenshots/Screen%20Shot%202021-12-14%20at%2010.03.55%20PM.png)
 
 **_Output_**:
+
+![](https://github.com/maktcr/CS101L/blob/main/Assignment_13/Screenshots/Screen%20Shot%202021-12-14%20at%2010.04.18%20PM.png)
